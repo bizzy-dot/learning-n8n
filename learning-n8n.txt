@@ -1,0 +1,2 @@
+com.intuit.quickbooks.accounting
+com.intuit.quickbooks.payment
